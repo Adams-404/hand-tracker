@@ -1,10 +1,8 @@
 # Hand tracking script
 
-<img width="1874" height="1054" alt="CleanShot 2025-11-28 at 16 52 46@2x" src="https://github.com/user-attachments/assets/e6cc6f50-1653-4204-9e3b-f7b8e1b31bdb" />
-
 ### About:
 
-This is a simple project that walks you through building a real-time hand tracking script using Mediapipe and OpenCV. The script will detect your hand from your webcam and draw 21 hand landmarks.
+This is a small personal project I built to experiment with real-time hand tracking using Mediapipe and OpenCV. The script captures video from your webcam, detects a hand in the frame, and draws all 21 hand landmarks in real time.
 
 
 ## Requirements:
